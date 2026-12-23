@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Analyzer - Get Actionable Feedback on Your Resume</title>
+    <meta name="description" content="Paste your resume and receive instant, AI-powered analysis with specific scores and improvement suggestions to help you stand out to hiring managers.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landing-page" class="page active">
+        <header class="header">
+            <div class="logo">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 2L3 7V18H17V7L10 2Z" fill="#2563EB" stroke="#2563EB" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M7 18V12H13V18" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Resume Analyzer</span>
+            </div>
+        </header>
+
+        <main class="hero-section">
+            <div class="badge">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8 1L9.5 6.5L15 8L9.5 9.5L8 15L6.5 9.5L1 8L6.5 6.5L8 1Z" fill="#3B82F6" stroke="#3B82F6" stroke-width="1.5" stroke-linejoin="round"/>
+                </svg>
+                AI-Powered Resume Analysis
+            </div>
+
+            <h1 class="hero-title">Get Actionable Feedback on Your Resume</h1>
+            
+            <p class="hero-description">
+                Paste your resume and receive instant, AI-powered analysis with specific scores and improvement suggestions to help you stand out to hiring managers.
+            </p>
+
+            <button class="cta-button" onclick="navigateToAnalyze()">
+                Get Started with Google
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 4L13 10L7 16" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="#3B82F6" stroke-width="2"/>
+                            <path d="M8 12L11 15L16 9" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">4 Key Dimensions</h3>
+                    <p class="feature-description">Clarity, achievements, technical depth, and presentation</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="#3B82F6" stroke-width="2"/>
+                            <path d="M8 12L11 15L16 9" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Actionable Tips</h3>
+                    <p class="feature-description">5-7 prioritized suggestions ranked by impact</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="#3B82F6" stroke-width="2"/>
+                            <path d="M8 12L11 15L16 9" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Save & Revisit</h3>
+                    <p class="feature-description">Track your progress with saved analyses</p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            © 2026 Resume Analyzer. Built with Lovable.
+        </footer>
+    </div>
+
+    <!-- Analyze Page -->
+    <div id="analyze-page" class="page">
+        <header class="header">
+            <div class="logo">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 2L3 7V18H17V7L10 2Z" fill="#2563EB" stroke="#2563EB" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M7 18V12H13V18" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Resume Analyzer</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#" onclick="navigateToAnalyze()">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3 3H13V13H3V3Z" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M6 6L10 10M10 6L6 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    New Analysis
+                </a>
+                <a href="#">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="2" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M2 6H14" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                    Dashboard
+                </a>
+                <a href="#">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 14L2 14L2 8M10 2L14 2L14 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M14 2L8 8L2 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Sign Out
+                </a>
+            </nav>
+        </header>
+
+        <main class="analyze-content">
+            <h1 class="page-title">Analyze Your Resume</h1>
+            <p class="page-subtitle">Paste your resume content below to receive AI-powered feedback</p>
+
+            <form id="analyze-form" onsubmit="analyzeResume(event)">
+                <div class="form-group">
+                    <label for="resume-content">Resume Content</label>
+                    <p class="form-hint">Copy and paste your entire resume text. Include all sections like experience, education, and skills.</p>
+                    <textarea 
+                        id="resume-content" 
+                        placeholder="Paste your resume content here..."
+                        rows="10"
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="job-description">Job Description (Optional)</label>
+                    <p class="form-hint">Add a job description to get targeted feedback on how well your resume matches the role requirements.</p>
+                    <textarea 
+                        id="job-description" 
+                        placeholder="Paste the job description here (optional)..."
+                        rows="6"
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">
+                    Analyze Resume
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 4L13 10L7 16" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </form>
+        </main>
+    </div>
+
+    <!-- Results Page -->
+    <div id="results-page" class="page">
+        <header class="header">
+            <div class="logo">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 2L3 7V18H17V7L10 2Z" fill="#2563EB" stroke="#2563EB" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M7 18V12H13V18" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Resume Analyzer</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#" onclick="navigateToAnalyze()">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3 3H13V13H3V3Z" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M6 6L10 10M10 6L6 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    New Analysis
+                </a>
+                <a href="#">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="2" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M2 6H14" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                    Dashboard
+                </a>
+                <a href="#">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 14L2 14L2 8M10 2L14 2L14 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M14 2L8 8L2 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Sign Out
+                </a>
+            </nav>
+        </header>
+
+        <main class="results-content">
+            <button class="back-button" onclick="navigateToAnalyze()">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                New Analysis
+            </button>
+
+            <h1 class="page-title">Your Resume Analysis</h1>
+            <p class="page-subtitle">Tailored analysis for the provided job description</p>
+
+            <div class="overall-score">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 2L3 7V18H17V7L10 2Z" fill="#3B82F6" stroke="#3B82F6" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M7 18V12H13V18" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Overall Score: <strong id="overall-score">75/100</strong></span>
+            </div>
+
+            <div class="scores-grid">
+                <div class="score-card">
+                    <div class="score-value red" id="clarity-score">30</div>
+                    <div class="score-info">
+                        <h3>Clarity & Organization</h3>
+                        <p>How easily a hiring manager can extract value from your resume</p>
+                    </div>
+                </div>
+
+                <div class="score-card">
+                    <div class="score-value red" id="achievement-score">10</div>
+                    <div class="score-info">
+                        <h3>Achievement Quantification</h3>
+                        <p>Use of metrics, scope, and impact in accomplishments</p>
+                    </div>
+                </div>
+
+                <div class="score-card">
+                    <div class="score-value red" id="technical-score">15</div>
+                    <div class="score-info">
+                        <h3>Technical Specificity</h3>
+                        <p>Domain-relevant keywords and technical depth</p>
+                    </div>
+                </div>
+
+                <div class="score-card">
+                    <div class="score-value red" id="presentation-score">20</div>
+                    <div class="score-info">
+                        <h3>Overall Presentation</h3>
+                        <p>Professional polish and completeness</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="suggestions-section">
+                <h2>Improvement Suggestions</h2>
+                
+                <div class="suggestion-card">
+                    <div class="suggestion-number">1</div>
+                    <div class="suggestion-content">
+                        <div class="suggestion-header">
+                            <h3>Add Detailed Experience or Projects</h3>
+                            <span class="priority-badge high">HIGH</span>
+                        </div>
+                        <p>Your current resume is virtually blank. For a company like Zoho, you need a clear section for 'Projects' or 'Work Experience'. Each entry must follow the 'Action Verb + Task + Result' formula (e.g., Developed a CRM module using Java that reduced data entry time by 20%).</p>
+                    </div>
+                </div>
+
+                <div class="suggestion-card">
+                    <div class="suggestion-number">2</div>
+                    <div class="suggestion-content">
+                        <div class="suggestion-header">
+                            <h3>Create a Dedicated Skills Section</h3>
+                            <span class="priority-badge high">HIGH</span>
+                        </div>
+                        <p>Zoho relies heavily on its own tech stack and standard web technologies. Explicitly list your proficiency in Java, C++, Python, or Javascript, along with frameworks like React or databases like MySQL/PostgreSQL.</p>
+                    </div>
+                </div>
+
+                <div class="suggestion-card">
+                    <div class="suggestion-number">3</div>
+                    <div class="suggestion-content">
+                        <div class="suggestion-header">
+                            <h3>Quantify Your Achievements</h3>
+                            <span class="priority-badge medium">MED</span>
+                        </div>
+                        <p>Add specific metrics to demonstrate impact. Instead of "Improved system performance," write "Optimized database queries, reducing response time by 40% and improving user satisfaction scores by 25%."</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
